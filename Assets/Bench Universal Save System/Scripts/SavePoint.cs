@@ -34,6 +34,20 @@ namespace Terresquall {
         // 1-frame override triggered by Interact().
         protected bool interactedInThisFrame = false;
 
+        protected virtual void OnEnable()
+        {
+#if ENABLE_INPUT_SYSTEM
+            interactKeys.Enable();
+#endif
+        }
+
+        protected virtual void OnDisable()
+        {
+#if ENABLE_INPUT_SYSTEM
+            interactKeys.Disable();
+#endif
+        }
+
         protected virtual void Start() {
             // Get all renderers attached to this save point.
             foreach (Renderer r in feedbackTargets) {

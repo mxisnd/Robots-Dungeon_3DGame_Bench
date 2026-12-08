@@ -31,7 +31,7 @@ namespace Terresquall {
 
             // Check if there is a SaveSlotManager. If not, show tooltip.
             UISaveSlotManager m = saveSlot.GetComponentInParent<UISaveSlotManager>();
-            if (!m.settings) {
+            if (!m || !m.settings) {
                 EditorGUILayout.HelpBox("Please configure your Bench settings under Window > Terresquall > Bench Universal Save System to start using the save system.", MessageType.Warning);
             }
 
