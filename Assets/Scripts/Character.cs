@@ -1,9 +1,11 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Terresquall;
 
-public class Character : MonoBehaviour
+public class Character : PersistentObject
 {
+    private const string SaveID = "PlayerData";
     public float cameraAngle = -45f;
     private CharacterController _cc;
     public float MoveSpeed = 6f;
@@ -17,6 +19,28 @@ public class Character : MonoBehaviour
     public float SlideSpeed = 10f;
 
     public int Coin;
+
+
+    [System.Serializable]
+    public new class SaveData : PersistentObject.SaveData
+    {
+        public int coins;
+        public int health;
+
+        public float x, y, z;
+        public float rotationY;
+
+        public Vector3 position
+        {
+            get { return new Vector3(x, y, z); }
+            set
+            {
+                x = value.x;
+                y = value.y;
+                z = value.z;
+            }
+        }
+    }
 
     //health
     private Health _health;
@@ -107,6 +131,81 @@ public class Character : MonoBehaviour
             _playerinput = GetComponent<PlayerInput>();
         }
     }
+
+    private void Start()
+    {
+        if (!IsPlayer)
+            return;
+
+        if (string.IsNullOrEmpty(saveID))
+        {
+            saveID = SaveID;
+        }
+
+        Bench.SaveFile currentSave = Bench.GetCurrentSaveFile();
+
+        if (currentSave != null &&
+            currentSave.slot == Bench.currentSlot)
+        {
+            Bench.QuickLoad(this);
+        }
+    }
+
+    public override PersistentObject.SaveData Save()
+    {
+        if (!IsPlayer || !CanSave() || _health == null)
+            return null;
+
+        return new SaveData
+        {
+            saveID = saveID,
+            position = transform.position,
+            rotationY = transform.eulerAngles.y,
+            coins = Coin,
+            health = _health.CurrentHealth
+        };
+    }
+
+    public override bool Load(PersistentObject.SaveData loadedData)
+    {
+        if (!IsPlayer)
+            return false;
+
+        SaveData data = loadedData as SaveData;
+
+        if (data == null)
+            return false;
+
+        bool wasEnabled = _cc.enabled;
+        _cc.enabled = false;
+
+        // Restore position and rotation
+        transform.position = data.position;
+        transform.rotation = Quaternion.Euler(
+            0f, data.rotationY, 0f
+        );
+
+        _cc.enabled = wasEnabled;
+
+        // Restore coins
+        Coin = data.coins;
+
+        // Restore health
+        if (_health != null)
+        {
+            _health.CurrentHealth = Mathf.Clamp(
+                data.health, 0, _health.MaxHealth
+            );
+        }
+
+        // Reset movement and knockback
+        _movementVelocity = Vector3.zero;
+        _verticalVelocity = 0f;
+        ImpactOnCharacter = Vector3.zero;
+
+        return true;
+    }
+
 
     private void CalculatePlayerMovement(){
         if(_playerinput.MouseButtonDown && _cc.isGrounded){
