@@ -28498,6 +28498,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_3
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!1001 &213488825
 PrefabInstance:
@@ -50980,6 +50981,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_4
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!1 &372481654
 GameObject:
@@ -81712,6 +81714,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_1
   EnemyToSpawn: {fileID: 843176298854679706}
 --- !u!1 &438230863
 GameObject:
@@ -81886,6 +81889,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e13341b2eeb76674ab0a0a1f77f007e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  saveID: Level2_Spawner2
   AllSpawnedEnemyEliminated:
     m_PersistentCalls:
       m_Calls:
@@ -81901,6 +81905,11 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  data:
+    saveID: 
+    hasSpawned: 0
+    allEnemiesEliminated: 0
+    killedEnemies: []
 --- !u!65 &443100763
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -161945,6 +161954,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_6
   EnemyToSpawn: {fileID: 5437820339238449573, guid: e048805dcb740884e816ce825d9bf15d, type: 3}
 --- !u!1 &754629580
 GameObject:
@@ -188682,6 +188692,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_5
   EnemyToSpawn: {fileID: 5437820339238449573, guid: e048805dcb740884e816ce825d9bf15d, type: 3}
 --- !u!1 &896227869 stripped
 GameObject:
@@ -195954,6 +195965,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_2
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!1 &1021690418
 GameObject:
@@ -206894,9 +206906,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e13341b2eeb76674ab0a0a1f77f007e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  saveID: Level2_Spawner1
   AllSpawnedEnemyEliminated:
     m_PersistentCalls:
       m_Calls: []
+  data:
+    saveID: 
+    hasSpawned: 0
+    allEnemiesEliminated: 0
+    killedEnemies: []
 --- !u!65 &1050943073
 BoxCollider:
   m_ObjectHideFlags: 0

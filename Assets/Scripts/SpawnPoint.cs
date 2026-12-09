@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class SpawnPoint : MonoBehaviour
 {
+    public string spawnID;
     public GameObject EnemyToSpawn;
     private void OnDrawGizmos() {
         Gizmos.color = Color.green;

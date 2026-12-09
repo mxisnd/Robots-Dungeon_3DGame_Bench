@@ -1171,6 +1171,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_3
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!4 &458797929 stripped
 Transform:
@@ -1371,6 +1372,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e13341b2eeb76674ab0a0a1f77f007e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  saveID: Level1_Spawner1
   AllSpawnedEnemyEliminated:
     m_PersistentCalls:
       m_Calls:
@@ -1386,6 +1388,11 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  data:
+    saveID: 
+    hasSpawned: 0
+    allEnemiesEliminated: 0
+    killedEnemies: []
 --- !u!65 &542862374
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1485,6 +1492,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_6
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!4 &604232271 stripped
 Transform:
@@ -1712,6 +1720,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_4
   EnemyToSpawn: {fileID: 5437820339238449573, guid: e048805dcb740884e816ce825d9bf15d, type: 3}
 --- !u!23 &683753095 stripped
 MeshRenderer:
@@ -1767,6 +1776,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_1
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!114 &745560249
 MonoBehaviour:
@@ -2684,6 +2694,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_5
   EnemyToSpawn: {fileID: 5437820339238449573, guid: e048805dcb740884e816ce825d9bf15d, type: 3}
 --- !u!1001 &1335936955
 PrefabInstance:
@@ -2764,6 +2775,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 470508377}
     m_Modifications:
+    - target: {fileID: 6717308067142037808, guid: 1a62824a58ec1294ebe3083cc0400f6f, type: 3}
+      propertyPath: saveID
+      value: Level1_Gate2
+      objectReference: {fileID: 0}
     - target: {fileID: 6717308067142037809, guid: 1a62824a58ec1294ebe3083cc0400f6f, type: 3}
       propertyPath: m_RootOrder
       value: 0
@@ -3101,6 +3116,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_7
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!1001 &1523575645
 PrefabInstance:
@@ -3313,6 +3329,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_8
   EnemyToSpawn: {fileID: 5437820339238449573, guid: e048805dcb740884e816ce825d9bf15d, type: 3}
 --- !u!114 &1538095108
 MonoBehaviour:
@@ -3999,6 +4016,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeb5df44f240cae48b29cd2e39e3d6c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnID: Enemy_2
   EnemyToSpawn: {fileID: 1171184881893420313, guid: 28c15b7768cdc71418ab96fd20007d12, type: 3}
 --- !u!114 &1966482978
 MonoBehaviour:
@@ -4291,6 +4309,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e13341b2eeb76674ab0a0a1f77f007e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  saveID: Level1_Spawner2
   AllSpawnedEnemyEliminated:
     m_PersistentCalls:
       m_Calls:
@@ -4318,6 +4337,11 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  data:
+    saveID: 
+    hasSpawned: 0
+    allEnemiesEliminated: 0
+    killedEnemies: []
 --- !u!65 &2017805628
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4347,6 +4371,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 470508377}
     m_Modifications:
+    - target: {fileID: 6717308067142037808, guid: 1a62824a58ec1294ebe3083cc0400f6f, type: 3}
+      propertyPath: saveID
+      value: Level1_Gate3
+      objectReference: {fileID: 0}
     - target: {fileID: 6717308067142037809, guid: 1a62824a58ec1294ebe3083cc0400f6f, type: 3}
       propertyPath: m_RootOrder
       value: 1
@@ -4760,6 +4788,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e13341b2eeb76674ab0a0a1f77f007e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  saveID: Level1_Spawner3
   AllSpawnedEnemyEliminated:
     m_PersistentCalls:
       m_Calls:
@@ -4775,6 +4804,11 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  data:
+    saveID: 
+    hasSpawned: 0
+    allEnemiesEliminated: 0
+    killedEnemies: []
 --- !u!65 &2120854956
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9514,6 +9548,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 416614501}
     m_Modifications:
+    - target: {fileID: 6717308067142037808, guid: 1a62824a58ec1294ebe3083cc0400f6f, type: 3}
+      propertyPath: saveID
+      value: Level1_Gate1
+      objectReference: {fileID: 0}
     - target: {fileID: 6717308067142037809, guid: 1a62824a58ec1294ebe3083cc0400f6f, type: 3}
       propertyPath: m_RootOrder
       value: 0
