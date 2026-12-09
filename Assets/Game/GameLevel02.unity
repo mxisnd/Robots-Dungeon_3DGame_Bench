@@ -5845,6 +5845,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5922,6 +5930,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6626,6 +6642,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7201,6 +7225,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18107,7 +18139,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2490037268914671485, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -32.83
+      value: -33.47
       objectReference: {fileID: 0}
     - target: {fileID: 2490037268914671485, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -18147,7 +18179,7 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2490037268914671485, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1489321297}
+      addedObject: {fileID: 1806722102}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3010008844070081991, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
       insertIndex: -1
@@ -18239,7 +18271,7 @@ MonoBehaviour:
   - {fileID: 187181632}
   - {fileID: 187181631}
   - {fileID: 187181630}
-  textHint: {fileID: 1842873072}
+  textHint: {fileID: 0}
   hideTextHintWhenOutOfRange: 1
   defaultTextHint: Press E to Save
   savingTextHint: Game Saving...
@@ -66990,6 +67022,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (24)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin25
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -98269,6 +98309,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin12
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin12
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -98363,6 +98411,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin21
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin21
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -141356,6 +141412,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin24
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin24
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -141830,6 +141894,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -188226,6 +188298,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HealOrb
       objectReference: {fileID: 0}
+    - target: {fileID: 5021452461277815072, guid: 3807e8fc583490c46a94f4ba23a1f2f2, type: 3}
+      propertyPath: coinID
+      value: Level2_HealOrb1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5021452461277815072, guid: 3807e8fc583490c46a94f4ba23a1f2f2, type: 3}
+      propertyPath: saveID
+      value: Level2_HealOrb1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -188431,6 +188511,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -207152,7 +207240,7 @@ Transform:
   m_GameObject: {fileID: 1061535723}
   serializedVersion: 2
   m_LocalRotation: {x: 0.24761446, y: -0.41696408, z: 0.1191688, w: 0.86638725}
-  m_LocalPosition: {x: 7.284362, y: 18.213953, z: -125.0852}
+  m_LocalPosition: {x: 7.2843595, y: 18.213953, z: -125.0852}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -207963,6 +208051,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -208694,6 +208790,14 @@ PrefabInstance:
     - target: {fileID: 3643614115530008759, guid: 3807e8fc583490c46a94f4ba23a1f2f2, type: 3}
       propertyPath: m_Name
       value: HealOrb (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5021452461277815072, guid: 3807e8fc583490c46a94f4ba23a1f2f2, type: 3}
+      propertyPath: coinID
+      value: Level2_HealOrb2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5021452461277815072, guid: 3807e8fc583490c46a94f4ba23a1f2f2, type: 3}
+      propertyPath: saveID
+      value: Level2_HealOrb2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -224858,6 +224962,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -237215,6 +237327,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -237623,6 +237743,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin14
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin14
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -238804,6 +238932,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin13
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin13
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -239009,6 +239145,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -239262,6 +239406,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -239724,6 +239876,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin22
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -246077,6 +246237,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin23
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin23
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -246483,108 +246651,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8252693682108794848, guid: 750e47dd71792b74e8d708dc8fd6b04a, type: 3}
   m_PrefabInstance: {fileID: 1488913684}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1489321296
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1489321297}
-  - component: {fileID: 1489321300}
-  - component: {fileID: 1489321299}
-  - component: {fileID: 1489321298}
-  m_Layer: 0
-  m_Name: Canvas
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1489321297
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1489321296}
-  m_LocalRotation: {x: 0.22590217, y: -0, z: -0, w: 0.97415}
-  m_LocalPosition: {x: 0, y: 0, z: 0.557}
-  m_LocalScale: {x: 0.26362228, y: 0.26362228, z: 0.26362228}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1842873074}
-  m_Father: {fileID: 187181637}
-  m_LocalEulerAnglesHint: {x: 26.112, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0.095, y: 1.71}
-  m_SizeDelta: {x: 10, y: 10}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1489321298
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1489321296}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
-  m_IgnoreReversedGraphics: 1
-  m_BlockingObjects: 0
-  m_BlockingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
---- !u!114 &1489321299
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1489321296}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 1
---- !u!223 &1489321300
-Canvas:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1489321296}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_RenderMode: 2
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
-  m_PixelPerfect: 0
-  m_ReceivesEvents: 1
-  m_OverrideSorting: 0
-  m_OverridePixelPerfect: 0
-  m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 25
-  m_UpdateRectTransformForStandalone: 0
-  m_SortingLayerID: 0
-  m_SortingOrder: 0
-  m_TargetDisplay: 0
 --- !u!1001 &1496783507
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -246872,6 +246938,143 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1502574818}
   m_Mesh: {fileID: -2524915592730471689, guid: c756e284df3ed4e4aa56ba849ddb4fda, type: 3}
+--- !u!1 &1502736570
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1502736571}
+  - component: {fileID: 1502736573}
+  - component: {fileID: 1502736572}
+  m_Layer: 0
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1502736571
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502736570}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalScale: {x: 0.045858826, y: 0.045858826, z: 0.045858826}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1806722102}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.0000036176, y: 0.55}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1502736572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502736570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: New Text
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1502736573
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502736570}
+  m_CullTransparentMesh: 1
 --- !u!1 &1507945309
 GameObject:
   m_ObjectHideFlags: 0
@@ -279008,7 +279211,7 @@ Transform:
   m_GameObject: {fileID: 1642069430}
   serializedVersion: 2
   m_LocalRotation: {x: 0.24761446, y: -0.41696408, z: 0.1191688, w: 0.86638725}
-  m_LocalPosition: {x: 7.284362, y: 18.213953, z: -125.0852}
+  m_LocalPosition: {x: 7.2843595, y: 18.213953, z: -125.0852}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -310143,6 +310346,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin15
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -311239,6 +311450,108 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1806603317}
   m_Mesh: {fileID: 1173665298885727734, guid: da81e2bd0b02fc44fa56b6d684406a3c, type: 3}
+--- !u!1 &1806722101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1806722102}
+  - component: {fileID: 1806722105}
+  - component: {fileID: 1806722104}
+  - component: {fileID: 1806722103}
+  m_Layer: 0
+  m_Name: Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1806722102
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806722101}
+  m_LocalRotation: {x: 0.23067623, y: -0.35455704, z: 0.13747127, w: 0.8956447}
+  m_LocalPosition: {x: 0, y: 0, z: -0.20999908}
+  m_LocalScale: {x: 0.26362002, y: 0.26362, z: 0.26362}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1502736571}
+  m_Father: {fileID: 187181637}
+  m_LocalEulerAnglesHint: {x: 30.71, y: -41.678, z: 5.518}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0.3999977, y: 2.1}
+  m_SizeDelta: {x: 10, y: 10}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1806722103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806722101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1806722104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806722101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 0
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 800, y: 600}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 1
+--- !u!223 &1806722105
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806722101}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 2
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
 --- !u!224 &1806963730 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1147374407383827216, guid: f93eeeb2c6817564d8011ad6cbd8c52a, type: 3}
@@ -311568,6 +311881,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin18
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin18
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -311866,143 +312187,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4981173699675101193, guid: f86bcbbdb9d00b148ab8e7c03787de8e, type: 3}
   m_PrefabInstance: {fileID: 1842776814}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1842873071
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1842873074}
-  - component: {fileID: 1842873073}
-  - component: {fileID: 1842873072}
-  m_Layer: 0
-  m_Name: Text (TMP)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &1842873072
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1842873071}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: New Text
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1842873073
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1842873071}
-  m_CullTransparentMesh: 1
---- !u!224 &1842873074
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1842873071}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0}
-  m_LocalScale: {x: 0.045858826, y: 0.045858826, z: 0.045858826}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1489321297}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0000036176, y: 0.55}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1844010836
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -327858,6 +328042,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin19
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin19
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -350052,6 +350244,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin20
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -360641,6 +360841,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin16
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin16
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -366523,6 +366731,14 @@ PrefabInstance:
     - target: {fileID: 4183557629335162327, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
       propertyPath: m_Name
       value: Coin (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: coinID
+      value: Level2_Coin17
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876024883465012100, guid: 071735e31f7c2b94a82f7dab6b167893, type: 3}
+      propertyPath: saveID
+      value: Level2_Coin17
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
