@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 using UnityEngine;
 using Terresquall;
 
@@ -26,6 +27,7 @@ public class Character : PersistentObject
     {
         public int coins;
         public int health;
+        public string sceneName;
 
         public float x, y, z;
         public float rotationY;
@@ -162,7 +164,8 @@ public class Character : PersistentObject
             position = transform.position,
             rotationY = transform.eulerAngles.y,
             coins = Coin,
-            health = _health.CurrentHealth
+            health = _health.CurrentHealth,
+            sceneName = SceneManager.GetActiveScene().name
         };
     }
 
@@ -176,16 +179,19 @@ public class Character : PersistentObject
         if (data == null)
             return false;
 
-        bool wasEnabled = _cc.enabled;
-        _cc.enabled = false;
+        // Only restore position if loading into the same scene.
+        if (data.sceneName == SceneManager.GetActiveScene().name)
+        {
+            bool wasEnabled = _cc.enabled;
+            _cc.enabled = false;
 
-        // Restore position and rotation
-        transform.position = data.position;
-        transform.rotation = Quaternion.Euler(
-            0f, data.rotationY, 0f
-        );
+            transform.position = data.position;
+            transform.rotation = Quaternion.Euler(
+                0f, data.rotationY, 0f
+            );
 
-        _cc.enabled = wasEnabled;
+            _cc.enabled = wasEnabled;
+        }
 
         // Restore coins
         Coin = data.coins;
@@ -193,9 +199,7 @@ public class Character : PersistentObject
         // Restore health
         if (_health != null)
         {
-            _health.CurrentHealth = Mathf.Clamp(
-                data.health, 0, _health.MaxHealth
-            );
+            _health.CurrentHealth = Mathf.Clamp(data.health, 0, _health.MaxHealth);
         }
 
         // Reset movement and knockback
@@ -205,7 +209,6 @@ public class Character : PersistentObject
 
         return true;
     }
-
 
     private void CalculatePlayerMovement(){
         if(_playerinput.MouseButtonDown && _cc.isGrounded){
