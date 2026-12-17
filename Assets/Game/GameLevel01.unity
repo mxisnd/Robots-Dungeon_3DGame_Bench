@@ -4204,6 +4204,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 232799504, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2490037268914671485, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.51
@@ -4247,6 +4251,10 @@ PrefabInstance:
     - target: {fileID: 3010008844070081991, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
       propertyPath: m_Name
       value: Save Point - Bench Basic Wood 3D Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 3010008844070081991, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 232799504, guid: bbf0635c870d7c24da3a632a00182ef9, type: 3}
@@ -6166,6 +6174,10 @@ PrefabInstance:
     - target: {fileID: 1028125631223424785, guid: d69b2d443e98397419031d29030bf71b, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787451072474959756, guid: d69b2d443e98397419031d29030bf71b, type: 3}
+      propertyPath: saveID
+      value: PlayerData
       objectReference: {fileID: 0}
     - target: {fileID: 3787451072474959756, guid: d69b2d443e98397419031d29030bf71b, type: 3}
       propertyPath: cameraAngle

@@ -21,6 +21,20 @@ public class SaveBench : SavePoint
     [Tooltip("Text shown after the game has been saved.")]
     public string savedTextHint = "Game Saved";
 
+    protected virtual void OnEnable()
+    {
+#if ENABLE_INPUT_SYSTEM
+        interactKeys.Enable();
+#endif
+    }
+
+    protected virtual void OnDisable()
+    {
+#if ENABLE_INPUT_SYSTEM
+        interactKeys.Disable();
+#endif
+    }
+
     protected override void Start()
     {
         base.Start();
